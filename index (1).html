@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Socityar | Páginas web para negocios que venden por Instagram</title>
+<meta name="description" content="Tu catálogo, precios, horarios y WhatsApp en una sola página. USD 100, pago único. Hecho en Argentina.">
+<link rel="canonical" href="https://socityar.com/">
+<meta name="theme-color" content="#0A0A0A">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:url" content="https://socityar.com/">
+<meta property="og:title" content="Socityar | Tu negocio, en una página que vende la idea sola">
+<meta property="og:description" content="Catálogo, precios y WhatsApp a un toque. USD 100, pago único.">
+<meta property="og:image" content="https://socityar.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600&family=Space+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--k:#0A0A0A;--b:#F4F3EF;--a:#FF4500;--e:cubic-bezier(.16,1,.3,1);--p:clamp(1.25rem,4vw,4rem)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{background:var(--b);color:var(--k);font:400 1rem/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+h1,h2,h3,.big{font-family:'Archivo Black',Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:-.04em;line-height:.92}
+h2{font-size:clamp(2.4rem,7.5vw,7rem);margin-bottom:2.5rem}
+.mono{font-family:'Space Mono',monospace;font-size:.8rem}
+section{padding:clamp(4.5rem,10vw,9rem) var(--p)}
+.dark{background:var(--k);color:var(--b)}
+header{position:fixed;inset:0 0 auto;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:calc(.6rem + env(safe-area-inset-top)) var(--p) .6rem;background:rgba(244,243,239,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid #0a0a0a22}
+.logo{font:1.35rem 'Archivo Black',sans-serif;letter-spacing:-.05em}.logo i{color:var(--a);font-style:normal}
+nav{display:flex;gap:2rem;align-items:center;font-size:.9rem}
+.btn{display:inline-flex;justify-content:center;align-items:center;min-height:52px;padding:0 1.6rem;border:1px solid currentColor;background:linear-gradient(var(--a) 0 0) left/0 100% no-repeat;font:600 .85rem Inter,sans-serif;text-transform:uppercase;letter-spacing:.04em;cursor:pointer;color:inherit;transition:background-size .5s var(--e),transform .5s var(--e),color .3s}
+.btn:hover{background-size:100% 100%;color:var(--k)}
+.solid{background-color:var(--a);border-color:var(--a);color:var(--k);background-image:linear-gradient(var(--b) 0 0)}
+nav .btn{min-height:42px;padding:0 1rem}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding-top:7rem;padding-bottom:3rem}
+h1{font-size:clamp(2.3rem,10.4vw,9.5rem)}
+h1 span{display:block}
+.sub{display:grid;gap:1.5rem;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--k)}
+.sub p{font-size:clamp(1.05rem,1.6vw,1.3rem);max-width:34rem}
+.row{display:flex;flex-wrap:wrap;gap:.75rem}
+.tick{background:var(--a);overflow:hidden;white-space:nowrap;padding:.8rem 0;border-block:1px solid var(--k)}
+.tick div{display:inline-flex;animation:m 28s linear infinite}
+.tick span{font:clamp(1.3rem,3vw,2.4rem) 'Archivo Black',sans-serif;letter-spacing:-.03em;padding-right:.4em}
+@keyframes m{to{transform:translateX(-50%)}}
+.tabs{display:flex;flex-wrap:wrap;border-top:1px solid #f4f3ef33}
+.tabs button{flex:1 1 50%;text-align:left;background:none;border:0;border-bottom:1px solid #f4f3ef33;color:inherit;font:clamp(1.3rem,3vw,2.6rem) 'Archivo Black',sans-serif;text-transform:uppercase;letter-spacing:-.04em;padding:.9rem 0;cursor:pointer;opacity:.4;transition:.4s var(--e)}
+.tabs button[aria-selected=true]{opacity:1;color:var(--a);padding-left:.6rem}
+.show{display:grid;gap:3rem;align-items:center}
+.phone{width:min(100%,360px);margin:auto;border:9px solid #222;border-radius:44px;overflow:hidden;background:var(--bg);color:var(--fg);transition:background .5s,color .5s}
+.screen{animation:in .6s var(--e)}
+@keyframes in{from{opacity:0;transform:translateY(16px)}}
+.cover{height:230px;position:relative;overflow:hidden}
+.art{position:absolute;inset:0;transition:transform 1.4s var(--e)}
+.phone:hover .art{transform:scale(1.09)}
+.cover b{position:absolute;left:1rem;bottom:.8rem;right:1rem;font:2.3rem/.9 'Archivo Black',sans-serif;text-transform:uppercase;letter-spacing:-.04em;color:#fff;text-shadow:0 2px 18px #000a}
+.body{padding:1rem}
+.li{display:grid;grid-template-columns:48px 1fr auto;gap:.75rem;align-items:center;padding:.65rem 0;border-bottom:1px solid #8885;font-size:.85rem}
+.li i{height:48px;background:var(--art)}
+.wa{display:block;text-align:center;background:#25D366;color:#06210f;font-weight:600;padding:.9rem;margin-top:1rem;border-radius:99px}
+.specs{display:grid;border-top:1px solid var(--k)}
+.spec{display:grid;grid-template-columns:3.5rem 1fr;padding:1.5rem 0;border-bottom:1px solid var(--k);transition:padding .5s var(--e),background .3s}
+.spec:hover{background:var(--a);padding-inline:1rem}
+.spec h3{font-size:clamp(1.3rem,2.4vw,2.1rem);margin-bottom:.4rem}
+.steps{list-style:none;display:grid;counter-reset:s}
+.steps li{counter-increment:s;border-left:1px solid #f4f3ef55;padding:0 0 2.5rem 1.5rem}
+.steps li:before{content:"0" counter(s);display:block;color:var(--a);font:3.5rem/1 'Archivo Black',sans-serif;margin-bottom:.8rem}
+.steps h3{font-size:1.25rem;margin-bottom:.5rem}
+.price{background:var(--a)}
+.price .big{font-size:clamp(4.5rem,21vw,19rem);white-space:nowrap}
+.terms{display:grid;margin-top:2.5rem;border-top:1px solid var(--k)}
+.terms p{padding:1.2rem 1rem 1.2rem 0;border-bottom:1px solid var(--k)}
+.terms b{display:block}
+details{border-bottom:1px solid var(--k)}
+details:first-of-type{border-top:1px solid var(--k)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;padding:1.5rem 0;font:600 clamp(1.15rem,2.2vw,1.7rem) Inter,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--a);transition:transform .4s var(--e)}
+details[open] summary:after{transform:rotate(45deg)}
+details p{max-width:44rem;padding-bottom:1.5rem}
+details[open] p{animation:in .5s var(--e)}
+form{display:grid;gap:1.5rem;max-width:46rem}
+label{display:grid;gap:.3rem;font-size:.9rem}
+input,select,textarea{width:100%;background:transparent;color:inherit;border:0;border-bottom:1px solid #f4f3ef66;border-radius:0;padding:.7rem 0;font:1.2rem Inter,sans-serif}
+input:focus,select:focus,textarea:focus{border-color:var(--a)}
+option{color:#000}
+footer{background:var(--k);color:var(--b);padding:3rem var(--p) calc(2rem + env(safe-area-inset-bottom));border-top:1px solid #f4f3ef33}
+footer .big{font-size:clamp(3rem,16.5vw,16rem)}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--e),transform .9s var(--e)}
+.js .rv.on{opacity:1;transform:none}
+@media(max-width:759px){nav a:not(.btn){display:none}.row .btn{width:100%}}
+@media(min-width:760px){.sub{grid-template-columns:1fr auto;align-items:end}.tabs{display:block}.tabs button{display:block;width:100%}.show{grid-template-columns:1.4fr 1fr}.specs{grid-template-columns:1fr 1fr;column-gap:3rem}.terms{grid-template-columns:repeat(3,1fr)}.split{display:grid;grid-template-columns:1fr 1.5fr;gap:3rem}}
+@media(min-width:1000px){.steps{grid-template-columns:repeat(5,1fr)}.steps li{padding-right:1.5rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.legal{display:flex;flex-wrap:wrap;margin:2rem 0;border-top:1px solid #f4f3ef33}
+.legal a{flex:1 1 220px;padding:1rem 0;border-bottom:1px solid #f4f3ef33;font-weight:600}.legal a:hover{color:var(--a)}
+dialog{width:min(760px,100% - 1.5rem);max-height:86dvh;margin:auto;border:1px solid var(--k);background:var(--b);color:var(--k);padding:0 clamp(1.25rem,4vw,3rem) 2rem;overscroll-behavior:contain}
+dialog::backdrop{background:#0a0a0acc;backdrop-filter:blur(6px)}
+dialog[open]{animation:in .5s var(--e)}
+.top{position:sticky;top:0;background:var(--b);padding:1rem 0;border-bottom:1px solid var(--k);display:flex;justify-content:flex-end}
+.top .btn{min-height:42px}
+dialog h2{font-size:clamp(1.7rem,5vw,3rem);margin:1.5rem 0}
+dialog h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+dialog .note{border-left:4px solid var(--a);padding-left:1rem;margin-top:2rem;font-size:.9rem}
+#ck{position:fixed;z-index:20;left:.75rem;right:.75rem;bottom:calc(.75rem + env(safe-area-inset-bottom));max-width:460px;background:var(--k);color:var(--b);border:1px solid #f4f3ef55;padding:1rem;font-size:.85rem}
+#ck[hidden]{display:none}#ck .row{margin-top:.8rem}#ck .btn{min-height:44px;flex:1}#ck u{cursor:pointer}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#inicio">SOCITYAR<i>.</i></a>
+  <nav><a href="#ejemplos">Ejemplos</a><a href="#incluye">Qué incluye</a><a href="#precio">Precio</a><a class="btn solid" href="#contacto">Pedir mi página</a></nav>
+</header>
+<main>
+<section class="hero" id="inicio">
+  <h1><span>Dejá de</span><span>perder</span><span>ventas en</span><span>historias</span><span>destacadas.</span></h1>
+  <div class="sub">
+    <p>Armamos la página de tu negocio: lo que vendés, cuánto sale, dónde estás y un botón para escribirte. Tu cliente la entiende en segundos.</p>
+    <div class="row"><a class="btn solid" href="#contacto">Pedir mi página</a><a class="btn" href="#ejemplos">Ver ejemplos en vivo</a></div>
+  </div>
+</section>
+
+<div class="tick" aria-label="Barberías, comida, ropa, estética, gimnasios y oficios"><div aria-hidden="true" id="tick"><span>BARBERÍAS · COMIDA · ROPA · ESTÉTICA · GIMNASIOS · OFICIOS ·</span></div></div>
+
+<section class="dark" id="ejemplos">
+  <h2>Mirá cómo queda la tuya</h2>
+  <div class="show">
+    <div>
+      <div class="tabs" role="tablist" aria-label="Elegí tu rubro"></div>
+      <p style="margin-top:1.5rem;opacity:.7">Tocá un rubro y mirá el celular. Los negocios y precios son de ejemplo.</p>
+    </div>
+    <div class="phone" role="tabpanel" aria-live="polite"></div>
+  </div>
+</section>
+
+<section id="incluye">
+  <h2 class="rv">Todo lo que te preguntan, ya respondido</h2>
+  <div class="specs" id="specs"></div>
+</section>
+
+<section class="dark">
+  <h2 class="rv">De tu chat a tu web</h2>
+  <ol class="steps rv">
+    <li><h3>Contás tu negocio</h3><p>Qué vendés, a quién y cómo te compran hoy.</p></li>
+    <li><h3>Mandás fotos</h3><p>Las de tu celular sirven. También precios y horarios.</p></li>
+    <li><h3>Primera versión</h3><p>La ves funcionando, desde un link.</p></li>
+    <li><h3>2 rondas de cambios</h3><p>Ajustamos textos, fotos y orden.</p></li>
+    <li><h3>Publicamos</h3><p>Queda online para tu bio, tus historias y WhatsApp.</p></li>
+  </ol>
+</section>
+
+<section class="price" id="precio">
+  <p class="big rv">USD 100</p>
+  <h3 style="font-size:clamp(1.6rem,4vw,3.5rem)">Pago único por tu página.</h3>
+  <div class="terms">
+    <p><b>En dos partes</b>50% al empezar y 50% al entregar.</p>
+    <p><b>Aparte</b>Dominio y hosting, si tienen costo. Tienda online o turnos a medida se cotizan por separado.</p>
+    <p><b>Mantenimiento opcional</b>Plan mensual para cambios y actualizaciones. Consultanos.</p>
+  </div>
+</section>
+
+<section class="split">
+  <h2>Antes de escribirnos</h2>
+  <div>
+    <details><summary>Ya tengo Instagram, ¿para qué una web?</summary><p>Instagram sirve para que te descubran. La web ordena lo que necesitan para decidirse: precios, catálogo, horarios y ubicación, sin buscar entre historias. Se complementan.</p></details>
+    <details><summary>¿Cuánto tarda?</summary><p>Depende sobre todo de cuándo nos mandes fotos, precios e información. Antes de empezar te confirmamos una fecha.</p></details>
+    <details><summary>¿Voy a vender más?</summary><p>Nadie puede garantizarlo. Lo que sí hace tu página es mostrar una imagen profesional, dejar todo claro y ahorrarte repetir precios por DM, para que las consultas lleguen más listas para cerrar.</p></details>
+    <details><summary>¿Puedo cambiar precios después?</summary><p>Sí. Nos pedís el cambio y lo actualizamos. Si cambiás precios seguido, te conviene el plan mensual.</p></details>
+  </div>
+</section>
+
+<section class="dark" id="contacto">
+  <h2 class="rv">Hagamos tu página</h2>
+  <form id="f">
+    <label>Tu nombre<input name="n" required autocomplete="name"></label>
+    <label>Rubro<select name="r" required><option value="">Elegí uno</option><option>Barbería/Peluquería</option><option>Comida</option><option>Ropa</option><option>Uñas y estética</option><option>Gimnasio</option><option>Otro</option></select></label>
+    <label>Qué necesitás<textarea name="q" rows="3" required></textarea></label>
+    <button class="btn solid" type="submit">Pedir mi página</button>
+    <p style="opacity:.7">Se abre WhatsApp con el mensaje armado. Lo revisás y lo mandás. Al enviarlo, tus datos se tratan según la <a href="#privacidad"><u>política de privacidad</u></a>.</p>
+  </form>
+</section>
+</main>
+<footer><p class="big">Socityar</p>
+<nav class="legal" aria-label="Legales">
+<a href="#privacidad">Política de privacidad</a><a href="#terminos">Términos y condiciones</a><a href="#cookies">Política de cookies</a><a href="#reembolsos">Devoluciones y reembolsos</a>
+<a target="_blank" rel="noopener" href="https://wa.me/5491125171569?text=Hola%2C%20quiero%20ejercer%20mi%20derecho%20de%20arrepentimiento.">Botón de arrepentimiento</a>
+<a target="_blank" rel="noopener" href="https://wa.me/5491125171569?text=Hola%2C%20quiero%20dar%20de%20baja%20el%20servicio.">Botón de baja de servicios</a>
+</nav><p class="mono"><a href="https://socityar.com">socityar.com</a> | Hecho en Argentina</p></footer>
+
+<dialog id="privacidad" aria-labelledby="t-privacidad"><div class="top"><button class="btn" type="button">Cerrar</button></div><h2 id="t-privacidad">Política de privacidad</h2><p class="mono">Última actualización: diciembre de 2026</p><h3>Responsable</h3><p>Socityar, estudio de diseño web de Argentina. Contacto: WhatsApp +54 9 11 2517-1569.</p><h3>Qué datos recibimos</h3><p>Tu número de WhatsApp, nombre, rubro, lo que nos cuentes y los materiales que nos mandes (fotos, logos, textos, precios). El formulario no guarda datos en este sitio: arma un mensaje que vos decidís enviar.</p><h3>Para qué los usamos</h3><p>Responder tu consulta, presupuestar, diseñar y mantener tu página, y gestionar cobros. No vendemos tus datos.</p><h3>Terceros</h3><p>WhatsApp (Meta), Google Fonts y el proveedor de alojamiento (GitHub Pages) pueden tratar datos como tu dirección IP, también fuera de Argentina, según sus propias políticas.</p><h3>Conservación</h3><p>Las consultas que no avanzan, hasta 12 meses. Los datos de proyectos, mientras dure el servicio y por los plazos legales o contables que correspondan.</p><h3>Tus derechos</h3><p>Podés pedir acceso, rectificación, actualización o supresión por WhatsApp (Ley 25.326). El acceso es gratuito a intervalos no menores a seis meses, salvo interés legítimo, y se responde en 10 días corridos. La rectificación o supresión, en 5 días hábiles. La Agencia de Acceso a la Información Pública, órgano de control de la ley, atiende denuncias y reclamos.</p><p class="note">Texto base orientativo. Conviene revisarlo con un abogado antes de operar a gran escala.</p></dialog>
+<dialog id="terminos" aria-labelledby="t-terminos"><div class="top"><button class="btn" type="button">Cerrar</button></div><h2 id="t-terminos">Términos y condiciones</h2><p class="mono">Última actualización: diciembre de 2026</p><h3>Alcance</h3><p>Diseño y publicación de una página web para tu negocio con lo acordado antes de empezar: portada, catálogo, WhatsApp, galería, ubicación, horarios, redes y preguntas frecuentes.</p><h3>Precio y pago</h3><p>USD 100, pago único: 50% al empezar y 50% al entregar. La forma de pago y el tipo de cambio, si pagás en pesos, se confirman antes del anticipo.</p><h3>Tus materiales</h3><p>Nos das fotos, textos, precios e información correcta, y declarás que tenés derecho a usarlos. Las demoras en el envío corren la fecha de entrega.</p><h3>Cambios</h3><p>Incluye 2 rondas de cambios sobre la primera versión. Juntá los pedidos de cada ronda en un solo envío. Los cambios adicionales se presupuestan aparte.</p><h3>Dominio y hosting</h3><p>Si tienen costo, se pagan aparte. El dominio se registra a tu nombre y es tuyo, igual que tus materiales. Cada proveedor aplica sus propias condiciones y renovaciones.</p><h3>Exclusiones</h3><p>No incluye tienda online, turnos a medida, fotografía, publicidad, manejo de redes ni garantía de ventas o posicionamiento.</p><h3>Mantenimiento</h3><p>El plan mensual es opcional, con alcance y precio acordados aparte. Podés darlo de baja cuando quieras.</p><h3>Ley aplicable</h3><p>Leyes de la República Argentina, sin limitar los derechos que te reconoce la Ley 24.240 de Defensa del Consumidor.</p><p class="note">Texto base orientativo. Conviene revisarlo con un abogado antes de operar a gran escala.</p></dialog>
+<dialog id="cookies" aria-labelledby="t-cookies"><div class="top"><button class="btn" type="button">Cerrar</button></div><h2 id="t-cookies">Política de cookies</h2><p class="mono">Última actualización: diciembre de 2026</p><h3>Qué usamos</h3><p>Este sitio no usa cookies propias, ni publicidad, ni herramientas de analítica. Guarda en el almacenamiento local de tu navegador un solo dato técnico: tu elección en el aviso.</p><h3>Servicios de terceros</h3><p>Las tipografías se cargan desde Google Fonts, que recibe datos técnicos como tu dirección IP. Si abrís WhatsApp, aplican las políticas de Meta.</p><h3>Cómo gestionarlas</h3><p>Podés borrar o bloquear cookies y datos del sitio desde los ajustes de privacidad de tu navegador. El sitio sigue funcionando. Si sumamos analítica, pediremos tu permiso antes.</p><h3>Tu elección</h3><p><button class="btn" type="button" id="reset">Volver a ver el aviso</button></p><p class="note">Texto base orientativo. Conviene revisarlo con un abogado antes de operar a gran escala.</p></dialog>
+<dialog id="reembolsos" aria-labelledby="t-reembolsos"><div class="top"><button class="btn" type="button">Cerrar</button></div><h2 id="t-reembolsos">Devoluciones y reembolsos</h2><p class="mono">Última actualización: diciembre de 2026</p><h3>Antes de iniciar el diseño</h3><p>Si cancelás, te devolvemos el 100% del anticipo.</p><h3>Diseño iniciado, sin primera versión</h3><p>Te devolvemos el 50% del anticipo.</p><h3>Primera versión entregada</h3><p>El anticipo no se reembolsa y no debés el saldo. El diseño no se publica.</p><h3>Sitio publicado</h3><p>No hay reembolso por cambio de opinión. Si hay errores atribuibles a nosotros respecto de lo acordado, los corregimos sin costo.</p><h3>Si no podemos cumplir</h3><p>Si cancelamos nosotros, te devolvemos todo lo pagado.</p><h3>Gastos a terceros</h3><p>Dominios u otros servicios ya contratados se rigen por las condiciones de cada proveedor.</p><h3>Plazo del reintegro</h3><p>Dentro de los 10 días hábiles de confirmada la cancelación, por el mismo medio de pago cuando sea posible.</p><h3>Arrepentimiento</h3><p>En contratos a distancia la ley prevé 10 días corridos para revocar, con excepciones como los productos y servicios personalizados (art. 1116 del Código Civil y Comercial). Estas reglas no limitan ningún derecho legal que te corresponda. Podés pedirlo con el botón de arrepentimiento al pie del sitio.</p><p class="note">Texto base orientativo. Conviene revisarlo con un abogado antes de operar a gran escala.</p></dialog>
+<aside id="ck" aria-label="Aviso de cookies" hidden>Sin publicidad ni rastreo propio. Guardamos tu elección en este navegador y usamos Google Fonts. <a href="#cookies"><u>Ver política</u></a>
+<div class="row"><button class="btn solid" type="button" data-c="aceptado">Aceptar</button><button class="btn" type="button" data-c="rechazado">Rechazar opcionales</button></div></aside>
+<script>
+document.documentElement.classList.add('js');
+const $=s=>document.querySelector(s), WA='https://wa.me/5491125171569?text=';
+$('#tick').innerHTML=$('#tick').innerHTML.repeat(4);
+
+const stripes='repeating-linear-gradient(115deg,';
+const R=[
+ {tab:'Barbería',name:'Filo Sur Barbería',bg:'#111',fg:'#f4f3ef',art:stripes+'#b3161f 0 34px,#eee 34px 68px,#14336b 68px 102px,#eee 102px 136px)',hours:'Mar a sáb, 10 a 20 h',cta:'Reservar turno',items:[['Corte clásico',12000],['Corte y barba',17000],['Perfilado de barba',8000]]},
+ {tab:'Comida',name:'La Brasa Burger',bg:'#fff4df',fg:'#24130a',art:'radial-gradient(circle at 70% 40%,#ffc23c 0 18%,#8a2d0c 19% 34%,#e8890c 35% 46%,#4a1605 47%)',hours:'Mié a dom, 19 a 00 h',cta:'Hacer mi pedido',items:[['Doble cheddar',11500],['Completa de la casa',13000],['Papas con verdeo',6500]]},
+ {tab:'Ropa',name:'Norte Indumentaria',bg:'#e9e7e0',fg:'#111',art:stripes+'#20241f 0 60px,#6d7560 60px 90px,#c9c2ac 90px 150px)',hours:'Lun a sáb, 11 a 19 h',cta:'Consultar talle',items:[['Remera oversize',22000],['Buzo canguro',48000],['Pantalón cargo',55000]]},
+ {tab:'Estética',name:'Alma Estudio',bg:'#fbeeee',fg:'#3a1420',art:'radial-gradient(ellipse at 30% 20%,#ffd6de,#d9607e 45%,#6b1230)',hours:'Lun a vie, 9 a 19 h',cta:'Pedir turno',items:[['Semipermanente',14000],['Esculpidas',24000],['Lifting de pestañas',18000]]}
+];
+const tabs=$('.tabs'), phone=$('.phone');
+function show(i){
+  const d=R[i];
+  [...tabs.children].forEach((b,j)=>b.setAttribute('aria-selected',i===j));
+  phone.style.cssText=`--bg:${d.bg};--fg:${d.fg};--art:${d.art}`;
+  phone.innerHTML=`<div class="screen"><div class="cover"><div class="art" style="background:var(--art)"></div><b>${d.name}</b></div><div class="body"><p class="mono">${d.hours}</p>${d.items.map(([n,p])=>`<div class="li"><i></i><span>${n}</span><strong>$${p.toLocaleString('es-AR')}</strong></div>`).join('')}<a class="wa" target="_blank" rel="noopener" href="${WA+encodeURIComponent('Hola Socityar, quiero una página como el ejemplo de '+d.tab+'.')}">${d.cta} por WhatsApp</a></div></div>`;
+}
+R.forEach((d,i)=>{
+  const b=document.createElement('button');
+  b.type='button';b.role='tab';b.textContent=d.tab;b.onclick=()=>show(i);tabs.append(b);
+});
+show(0);
+
+$('#specs').innerHTML=[
+ ['Portada de impacto','Se entiende qué hacés apenas entran.'],
+ ['Catálogo con precios','Productos o servicios ordenados y claros.'],
+ ['WhatsApp a un toque','Botón directo, con el mensaje ya empezado.'],
+ ['Galería','Tus trabajos y productos, en grande.'],
+ ['Ubicación y horarios','Saben cuándo ir y cómo llegar.'],
+ ['Redes','Instagram y tus otros canales, enlazados.'],
+ ['Preguntas frecuentes','Las dudas de siempre, contestadas.'],
+ ['Pensada para celular','Cómoda de usar con el pulgar.']
+].map(([t,x],i)=>`<article class="spec rv"><span class="mono">0${i+1}</span><div><h3>${t}</h3><p>${x}</p></div></article>`).join('');
+
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+}else document.documentElement.classList.remove('js');
+
+if(matchMedia('(pointer:fine) and (prefers-reduced-motion:no-preference)').matches)
+  document.querySelectorAll('.btn').forEach(b=>{
+    b.onpointermove=e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.12}px,${(e.clientY-r.top-r.height/2)*.2}px)`};
+    b.onpointerleave=()=>b.style.transform='';
+  });
+
+const ck=$('#ck'), KEY='consentimiento';
+let saved; try{saved=localStorage.getItem(KEY)}catch{}
+ck.hidden=!!saved;
+ck.querySelectorAll('button').forEach(b=>b.onclick=()=>{try{localStorage.setItem(KEY,b.dataset.c)}catch{}ck.hidden=true});
+$('#reset').onclick=()=>{try{localStorage.removeItem(KEY)}catch{}$('#cookies').close();ck.hidden=false};
+const openLegal=()=>{const d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DIALOG'&&!d.open)d.showModal()};
+addEventListener('hashchange',openLegal);openLegal();
+document.querySelectorAll('dialog').forEach(d=>{
+  d.addEventListener('close',()=>{if(location.hash==='#'+d.id)history.replaceState(null,'',location.pathname+location.search)});
+  d.querySelector('.top button').onclick=()=>d.close();
+  d.onclick=e=>{if(e.target===d)d.close()};
+});
+
+$('#f').onsubmit=e=>{
+  e.preventDefault();
+  const d=new FormData(e.target);
+  const url=WA+encodeURIComponent(`Hola Socityar, soy ${d.get('n').trim()}.\nRubro: ${d.get('r')}\nNecesito: ${d.get('q').trim()}`);
+  const w=window.open(url,'_blank');
+  if(w) w.opener=null; else location.href=url;
+};
+</script>
+</body>
+</html>
